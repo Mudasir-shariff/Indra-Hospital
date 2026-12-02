@@ -91,10 +91,10 @@ export const siteData: SiteData = {
       },
       {
         department: "Urology OPD",
-        morning: "10:30 AM – 3:00 PM (Mon–Sat)",
-        evening: "10:30 AM – 8:30 PM (Sunday)",
+        evening: "5:00 PM – 8:30 PM (Everyday)",
+        timings: "5:00 PM – 8:30 PM Everyday | 24/7 Emergency Available",
         status: "Daily OPD Available",
-        notes: "Daily OPD available. Laser stone & endourology consultations."
+        notes: "Daily evening OPD (5:00 PM – 8:30 PM). Available 24/7 for urological emergencies."
       },
       {
         department: "General Medicine OPD",

@@ -28,9 +28,9 @@ export const patientInfoData: PatientInfoData = {
     },
     {
       department: "Urology OPD",
-      timings: "Monday – Saturday: 10:30 AM – 3:00 PM | Sunday: 10:30 AM – 8:30 PM",
+      timings: "Everyday: 5:00 PM – 8:30 PM | 24/7 Emergency Available",
       statusBadge: "Daily OPD Available",
-      details: "Daily OPD available. Laser stone clinic, urinary tract, and prostate consultations."
+      details: "Daily evening OPD available every day (5:00 PM – 8:30 PM), plus 24/7 emergency urology care for acute stone pain and urinary emergencies."
     },
     {
       department: "General Medicine OPD",

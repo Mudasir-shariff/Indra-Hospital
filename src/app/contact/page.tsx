@@ -227,6 +227,7 @@ export default function ContactPage() {
                     >
                       <option value="Morning (10:30 AM - 3:00 PM)">Morning (10:30 AM – 3:00 PM)</option>
                       <option value="Evening (5:30 PM - 8:30 PM)">Evening (5:30 PM – 8:30 PM)</option>
+                      <option value="Urology Evening (5:00 PM - 8:30 PM)">Urology OPD (5:00 PM – 8:30 PM Everyday)</option>
                     </select>
                   </div>
                 </div>
@@ -346,7 +347,7 @@ export default function ContactPage() {
                     <div className="text-[11px] font-bold text-emerald-700 uppercase">Daily OPD Available:</div>
                     <div className="pl-1.5 space-y-0.5">
                       <div>• <strong>Orthopaedics:</strong> 10:30 AM – 3:00 PM & 5:30 PM – 8:30 PM</div>
-                      <div>• <strong>Urology:</strong> Mon–Sat 10:30 AM – 3:00 PM | Sun 10:30 AM – 8:30 PM</div>
+                      <div>• <strong>Urology:</strong> 5:00 PM – 8:30 PM Everyday (24/7 Emergency)</div>
                       <div>• <strong>General Medicine:</strong> 10:30 AM – 3:00 PM & 5:30 PM – 8:30 PM</div>
                     </div>
                     <div className="text-[11px] font-bold text-[#0068B0] uppercase pt-1">Available on Appointment Basis:</div>

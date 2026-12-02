@@ -97,7 +97,7 @@ export default function ContactSection() {
                     </div>
                     <div className="pl-2 space-y-0.5 text-xs text-charcoal">
                       <div><strong>Orthopaedics:</strong> 10:30 AM – 3:00 PM & 5:30 PM – 8:30 PM</div>
-                      <div><strong>Urology:</strong> Mon–Sat 10:30 AM – 3:00 PM | Sun 10:30 AM – 8:30 PM</div>
+                      <div><strong>Urology:</strong> 5:00 PM – 8:30 PM Everyday (24/7 Emergency)</div>
                       <div><strong>General Medicine:</strong> 10:30 AM – 3:00 PM & 5:30 PM – 8:30 PM</div>
                     </div>
                     <div className="text-[11px] font-bold text-[#0068B0] uppercase tracking-wide pt-1">

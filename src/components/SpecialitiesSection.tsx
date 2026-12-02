@@ -113,7 +113,7 @@ export default function SpecialitiesSection() {
                     <span>Urology</span>
                   </div>
                   <div className="text-[11px] text-muted mt-1">
-                    Daily Stone & Renal OPD
+                    5:00 PM – 8:30 PM Everyday • 24/7 Emergency
                   </div>
                 </div>
 

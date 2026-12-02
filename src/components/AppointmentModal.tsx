@@ -229,6 +229,7 @@ export default function AppointmentModal({
                 >
                   <option value="Morning (10:30 AM - 3:00 PM)">Morning (10:30 AM – 3:00 PM)</option>
                   <option value="Evening (5:30 PM - 8:30 PM)">Evening (5:30 PM – 8:30 PM)</option>
+                  <option value="Urology Evening (5:00 PM - 8:30 PM)">Urology OPD (5:00 PM – 8:30 PM Everyday)</option>
                 </select>
               </div>
             </div>

@@ -321,7 +321,7 @@ export const allHospitalSpecialities: HospitalSpeciality[] = [
     category: "Super Speciality",
     opdType: "Daily OPD",
     opdBadge: "Daily OPD Available",
-    scheduleInfo: "Monday – Saturday: 10:30 AM – 3:00 PM | Sunday: 10:30 AM – 8:30 PM",
+    scheduleInfo: "Everyday: 5:00 PM – 8:30 PM | 24/7 Emergency",
     shortDesc: "Advanced minimally invasive laser stone treatments (RIRS, PCNL), prostate surgeries, endourology, reconstructive urology, and male reproductive health.",
     iconName: "Droplets",
     procedures: [

@@ -90,6 +90,10 @@ export default function UrologyPage() {
               <p className="text-xs text-muted leading-relaxed">
                 Consultant Urologist, Andrologist & Renal Transplant Surgeon specializing in minimally invasive endourology, RIRS laser stone clearance, and prostate surgery.
               </p>
+              <div className="p-3.5 rounded-2xl bg-[#FAFAF8] border border-line text-xs space-y-1">
+                <div className="font-bold text-[#0068B0]">OPD: 5:00 PM – 8:30 PM Everyday</div>
+                <div className="text-[#C03A21] font-semibold">Available 24/7 for Urological Emergencies</div>
+              </div>
               <div className="pt-2">
                 <Link
                   href="/contact"
